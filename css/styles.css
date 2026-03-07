@@ -1560,6 +1560,103 @@ footer {
   background: var(--gold-dim);
 }
 
+/* ===== CASINO SITE CARDS (Sweepstakes Guide) ===== */
+.site-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.casino-site-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.2s;
+}
+
+.casino-site-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.casino-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.casino-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.casino-verdict {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.casino-verdict.positive {
+  color: var(--neon-green);
+  background: var(--neon-green-dim);
+}
+
+.casino-verdict.neutral {
+  color: var(--gold);
+  background: var(--gold-dim);
+}
+
+.casino-details {
+  padding: 1rem 1.2rem;
+}
+
+.casino-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.casino-stat:last-child {
+  border-bottom: none;
+}
+
+.casino-stat .stat-label {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.casino-stat .stat-value {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: right;
+  max-width: 60%;
+}
+
+.casino-note {
+  padding: 0.8rem 1.2rem;
+  background: rgba(255,255,255,0.02);
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.casino-note strong {
+  color: var(--text-primary);
+}
+
 /* ===== COMPARISON TABLE ===== */
 .comparison-table {
   width: 100%;
@@ -2409,6 +2506,7 @@ footer {
   .footer-columns { flex-direction: column; gap: 1.5rem; }
   .ext-buttons { flex-direction: column; }
   .site-grid { grid-template-columns: 1fr; }
+  .site-comparison-grid { grid-template-columns: 1fr; }
   .blog-grid { grid-template-columns: 1fr; }
   .contrib-list { grid-template-columns: 1fr; }
 }
