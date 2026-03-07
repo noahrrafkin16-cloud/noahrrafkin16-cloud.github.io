@@ -1615,6 +1615,11 @@ footer {
   background: var(--gold-dim);
 }
 
+.casino-verdict.negative {
+  color: var(--red-accent);
+  background: var(--red-dim);
+}
+
 .casino-details {
   padding: 1rem 1.2rem;
 }
