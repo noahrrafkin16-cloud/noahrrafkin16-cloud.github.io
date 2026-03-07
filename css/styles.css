@@ -1657,6 +1657,25 @@ footer {
   color: var(--text-primary);
 }
 
+.casino-signup {
+  display: block;
+  text-align: center;
+  padding: 0.7rem 1.2rem;
+  background: var(--gold);
+  color: #000;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border-bottom-left-radius: 11px;
+  border-bottom-right-radius: 11px;
+  transition: background 0.2s, filter 0.2s;
+}
+
+.casino-signup:hover {
+  filter: brightness(1.15);
+}
+
 /* ===== COMPARISON TABLE ===== */
 .comparison-table {
   width: 100%;
