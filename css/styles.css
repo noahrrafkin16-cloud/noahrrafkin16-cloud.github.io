@@ -14,6 +14,9 @@
   --red-glow: rgba(255, 59, 59, 0.4);
   --blue-accent: #4d8dff;
   --blue-dim: rgba(77, 141, 255, 0.12);
+  --purple-accent: #a855f7;
+  --purple-dim: rgba(168, 85, 247, 0.12);
+  --purple-glow: rgba(168, 85, 247, 0.4);
   --text-primary: #f0f0f0;
   --text-secondary: #8a8a9a;
   --text-muted: #55556a;
@@ -394,6 +397,7 @@ nav {
 .ticker-item .icon { font-size: 1rem; }
 .ticker-item.green { color: var(--neon-green); }
 .ticker-item.gold { color: var(--gold); }
+.ticker-item.purple { color: var(--purple-accent); }
 
 @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
@@ -935,6 +939,8 @@ nav {
 .pillar-card:nth-child(1)::before { background: var(--gold); }
 .pillar-card:nth-child(2)::before { background: var(--neon-green); }
 .pillar-card:nth-child(3)::before { background: var(--red-accent); }
+.pillar-card:nth-child(4)::before { background: var(--purple-accent); }
+.pillar-card:nth-child(5)::before { background: var(--blue-accent); }
 
 .pillar-card:hover {
   background: var(--bg-card-hover);
@@ -955,6 +961,8 @@ nav {
 .pillar-card:nth-child(1) .pillar-name { color: var(--gold); }
 .pillar-card:nth-child(2) .pillar-name { color: var(--neon-green); }
 .pillar-card:nth-child(3) .pillar-name { color: var(--red-accent); }
+.pillar-card:nth-child(4) .pillar-name { color: var(--purple-accent); }
+.pillar-card:nth-child(5) .pillar-name { color: var(--blue-accent); }
 
 .pillar-title {
   font-family: 'Bebas Neue', sans-serif;
@@ -992,6 +1000,16 @@ nav {
 .pillar-card:nth-child(3) .pillar-badge {
   color: var(--text-muted);
   background: rgba(255, 255, 255, 0.04);
+}
+
+.pillar-card:nth-child(4) .pillar-badge {
+  color: var(--purple-accent);
+  background: var(--purple-dim);
+}
+
+.pillar-card:nth-child(5) .pillar-badge {
+  color: var(--blue-accent);
+  background: var(--blue-dim);
 }
 
 /* ===== HOW IT WORKS ===== */
@@ -1202,7 +1220,9 @@ nav {
 .guide-card:nth-child(1) .guide-category { color: var(--gold); }
 .guide-card:nth-child(2) .guide-category { color: var(--neon-green); }
 .guide-card:nth-child(3) .guide-category { color: var(--red-accent); }
-.guide-card:nth-child(4) .guide-category { color: var(--blue-accent); }
+.guide-card:nth-child(4) .guide-category { color: var(--purple-accent); }
+.guide-card:nth-child(5) .guide-category { color: var(--blue-accent); }
+.guide-card:nth-child(6) .guide-category { color: var(--neon-green); }
 
 .guide-title {
   font-weight: 600;
@@ -1425,6 +1445,10 @@ footer {
   background: radial-gradient(circle, rgba(77, 141, 255, 0.05) 0%, transparent 65%);
 }
 
+.page-hero.purple-hero::before {
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.05) 0%, transparent 65%);
+}
+
 .page-hero h1 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(3rem, 7vw, 6rem);
@@ -1534,6 +1558,127 @@ footer {
 .site-badge.tracking {
   color: var(--gold);
   background: var(--gold-dim);
+}
+
+/* ===== CASINO SITE CARDS (Sweepstakes Guide) ===== */
+.site-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.casino-site-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.2s;
+}
+
+.casino-site-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.casino-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.casino-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+}
+
+.casino-verdict {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.casino-verdict.positive {
+  color: var(--neon-green);
+  background: var(--neon-green-dim);
+}
+
+.casino-verdict.neutral {
+  color: var(--gold);
+  background: var(--gold-dim);
+}
+
+.casino-verdict.negative {
+  color: var(--red-accent);
+  background: var(--red-dim);
+}
+
+.casino-details {
+  padding: 1rem 1.2rem;
+}
+
+.casino-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.casino-stat:last-child {
+  border-bottom: none;
+}
+
+.casino-stat .stat-label {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.casino-stat .stat-value {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: right;
+  max-width: 60%;
+}
+
+.casino-note {
+  padding: 0.8rem 1.2rem;
+  background: rgba(255,255,255,0.02);
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.casino-note strong {
+  color: var(--text-primary);
+}
+
+.casino-signup {
+  display: block;
+  text-align: center;
+  padding: 0.7rem 1.2rem;
+  background: var(--gold);
+  color: #000;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border-bottom-left-radius: 11px;
+  border-bottom-right-radius: 11px;
+  transition: background 0.2s, filter 0.2s;
+}
+
+.casino-signup:hover {
+  filter: brightness(1.15);
 }
 
 /* ===== COMPARISON TABLE ===== */
@@ -1961,6 +2106,8 @@ footer {
 .blog-tag.earnings { color: var(--neon-green); background: var(--neon-green-dim); }
 .blog-tag.legal { color: var(--blue-accent); background: var(--blue-dim); }
 .blog-tag.review { color: var(--gold); background: var(--gold-dim); }
+.blog-tag.prediction { color: var(--purple-accent); background: var(--purple-dim); }
+.blog-tag.casino { color: var(--red-accent); background: var(--red-dim); }
 
 .blog-card .blog-title {
   font-weight: 600;
@@ -2383,6 +2530,7 @@ footer {
   .footer-columns { flex-direction: column; gap: 1.5rem; }
   .ext-buttons { flex-direction: column; }
   .site-grid { grid-template-columns: 1fr; }
+  .site-comparison-grid { grid-template-columns: 1fr; }
   .blog-grid { grid-template-columns: 1fr; }
   .contrib-list { grid-template-columns: 1fr; }
 }
