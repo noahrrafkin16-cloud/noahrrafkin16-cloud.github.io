@@ -1511,6 +1511,88 @@ footer {
   font-weight: 600;
 }
 
+/* ===== REFERRAL SHOWCASE SECTION ===== */
+.referral-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.referral-site-card {
+  background: linear-gradient(160deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.referral-site-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px rgba(255, 215, 0, 0.18), 0 12px 30px rgba(0,0,0,0.28);
+}
+
+.referral-site-card.hot {
+  border-color: rgba(255, 215, 0, 0.45);
+  box-shadow: 0 0 0 1px rgba(255, 215, 0, 0.18), 0 0 30px rgba(255, 215, 0, 0.08);
+}
+
+.referral-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.referral-rank {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+  color: var(--gold);
+}
+
+.referral-pill {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--bg-dark);
+  background: var(--gold);
+  border-radius: 20px;
+  padding: 0.25rem 0.55rem;
+}
+
+.referral-site-card h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+  font-size: 1.55rem;
+  margin: 0;
+}
+
+.referral-site-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.referral-site-card .btn-primary {
+  margin-top: auto;
+  justify-content: center;
+  width: 100%;
+  font-size: 0.75rem;
+  padding: 0.8rem 1rem;
+}
+
+.referral-disclosure {
+  margin-top: 1.2rem;
+  text-align: center;
+  font-size: 0.73rem;
+  color: var(--text-muted);
+}
+
 /* ===== SITE GRID (for supported sites etc.) ===== */
 .site-grid {
   display: grid;
