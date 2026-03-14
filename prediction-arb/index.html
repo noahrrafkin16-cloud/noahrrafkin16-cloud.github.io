@@ -10,8 +10,23 @@
 <meta property="og:description" content="Find guaranteed profit between prediction markets. Exploit price discrepancies across Polymarket, Kalshi, and PredictIt.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bonusbandit.win/prediction-arb/">
+<meta property="og:image" content="https://bonusbandit.win/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Edge — Prediction Market Arbitrage Guide">
+<meta name="twitter:description" content="Find guaranteed profit between prediction markets. Exploit price discrepancies across Polymarket, Kalshi, and PredictIt.">
+<meta name="twitter:image" content="https://bonusbandit.win/og-image.png">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bonusbandit.win/"},
+    {"@type": "ListItem", "position": 2, "name": "Prediction Arb", "item": "https://bonusbandit.win/prediction-arb/"}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -342,11 +357,14 @@
   <div class="section-tag" style="color: var(--purple-accent);">// Get Started</div>
   <h2>THE MARKET IS<br><span style="color: var(--purple-accent);">MISPRICED</span>.</h2>
   <p>Get alerts when we find prediction market arbs, new guides drop, and tools launch. Free forever.</p>
-  <form class="email-form">
-    <input type="email" placeholder="your@email.com" required>
+  <form class="email-form" data-source-label="Get Alerts" novalidate>
+    <input type="email" name="email" placeholder="your@email.com" autocomplete="email" inputmode="email" required>
+    <div class="email-form-trap" aria-hidden="true">
+      <label>Leave this field empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    </div>
     <button type="submit" style="background: var(--purple-accent);">Get Alerts</button>
   </form>
-  <div class="email-success">You're in. We'll ping you when the arbs surface.</div>
+  <div class="email-status" aria-live="polite"></div>
 </section>
 
 <!-- FOOTER -->

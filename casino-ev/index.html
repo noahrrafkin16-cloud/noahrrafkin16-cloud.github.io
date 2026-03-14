@@ -10,8 +10,23 @@
 <meta property="og:description" content="Math-driven guide to extracting +EV from online casino promotions. Deposit matches, loss-back, and reloads broken down by expected value.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bonusbandit.win/casino-ev/">
+<meta property="og:image" content="https://bonusbandit.win/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Casino +EV Extraction Guide — Bonus Bandit">
+<meta name="twitter:description" content="Math-driven guide to extracting +EV from online casino promotions. Deposit matches, loss-back, and reloads broken down by expected value.">
+<meta name="twitter:image" content="https://bonusbandit.win/og-image.png">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bonusbandit.win/"},
+    {"@type": "ListItem", "position": 2, "name": "Casino +EV", "item": "https://bonusbandit.win/casino-ev/"}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -449,11 +464,14 @@
   <div class="section-tag" style="color: var(--blue-accent);">// Start Extracting</div>
   <h2>THE HOUSE EDGE<br>WORKS <span style="color: var(--blue-accent);">FOR</span> YOU.</h2>
   <p>Get weekly bonus alerts, new +EV guides, and casino promo breakdowns straight to your inbox.</p>
-  <form class="email-form">
-    <input type="email" placeholder="your@email.com" required>
+  <form class="email-form" data-source-label="Get +EV Alerts" novalidate>
+    <input type="email" name="email" placeholder="your@email.com" autocomplete="email" inputmode="email" required>
+    <div class="email-form-trap" aria-hidden="true">
+      <label>Leave this field empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    </div>
     <button type="submit" style="background: var(--blue-accent);">Get +EV Alerts</button>
   </form>
-  <div class="email-success">You're in. We'll send the best +EV promos your way.</div>
+  <div class="email-status" aria-live="polite"></div>
 </section>
 
 <!-- FOOTER -->
