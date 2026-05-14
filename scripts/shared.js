@@ -2,7 +2,10 @@
 const fs = require('fs');
 const path = require('path');
 
-const CATALOG_PATH = path.join(__dirname, '..', 'catalog', 'site-catalog.json');
+const ROOT_DIR = path.join(__dirname, '..');
+const PAGES_DIR = path.join(ROOT_DIR, 'src', 'pages');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const CATALOG_PATH = path.join(PUBLIC_DIR, 'catalog', 'site-catalog.json');
 
 const DISPLAY_NAMES = {
   McLuck: 'McLuck', CrownCoins: 'Crown Coins', FortuneWins: 'Fortune Wins',
@@ -61,12 +64,12 @@ function buildNav() {
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links">
-    <li><a href="/sweepstakes/">Beat the Spin</a></li>
-    <li><a href="/matched-betting/">Matched Betting</a></li>
-    <li><a href="/bonus-churning/">Bonus Churning</a></li>
-    <li><a href="/prediction-arb/">Prediction Arb</a></li>
-    <li><a href="/casino-ev/">Casino +EV</a></li>
-    <li><a href="/reviews/">Reviews</a></li>
+    <li><a href="/banks/">Banks</a></li>
+    <li><a href="/credit-cards/">Cards</a></li>
+    <li><a href="/sportsbooks/">Sportsbooks</a></li>
+    <li><a href="/sweepstakes/">Sweeps</a></li>
+    <li><a href="/offerwalls/">Offerwalls</a></li>
+    <li><a href="/verticals/">All Verticals</a></li>
     <li><a href="/tools/">Tools</a></li>
     <li><a href="https://beatthespin.com/download" class="nav-cta">Download</a></li>
   </ul>
@@ -78,9 +81,14 @@ function buildFooter() {
   return `<footer style="text-align:center;padding:40px 20px;color:var(--text-muted);font-size:0.85rem;border-top:1px solid var(--border);margin-top:60px;">
   <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:12px;">
     <a href="/">Home</a>
-    <a href="/reviews/">Reviews</a>
+    <a href="/verticals/">Verticals</a>
+    <a href="/banks/">Banks</a>
+    <a href="/credit-cards/">Cards</a>
+    <a href="/sportsbooks/">Sportsbooks</a>
+    <a href="/sweepstakes/">Sweeps</a>
     <a href="/tools/">Tools</a>
-    <a href="/sweepstakes/">Sweepstakes</a>
+    <a href="/methodology/">Methodology</a>
+    <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
     <a href="/privacy/">Privacy</a>
     <a href="/disclaimer/">Disclaimer</a>
     <a href="https://beatthespin.com/download">Get the Extension</a>
@@ -123,7 +131,7 @@ function tierColor(tier) {
 }
 
 module.exports = {
-  CATALOG_PATH, loadCatalog, getPublishableSites,
+  ROOT_DIR, PAGES_DIR, PUBLIC_DIR, CATALOG_PATH, loadCatalog, getPublishableSites,
   getDisplayName, esc, fmtSC, fmtPT, fmtMin, fmtPayout,
   ensureDir, todayISO, buildNav, buildFooter,
   derivePros, deriveCons, tierLabel, tierColor,

@@ -4,10 +4,10 @@ const path = require('path');
 const {
   getPublishableSites, getDisplayName, esc, fmtSC, fmtPT, fmtMin, fmtPayout,
   ensureDir, todayISO, buildNav, buildFooter,
-  derivePros, deriveCons, tierLabel, tierColor,
+  derivePros, deriveCons, tierLabel, tierColor, PAGES_DIR,
 } = require('../shared');
 
-const OUT_DIR = path.join(__dirname, '..', '..', 'reviews');
+const OUT_DIR = path.join(PAGES_DIR, 'reviews');
 
 function buildReviewPage(site) {
   const name = getDisplayName(site.site_id);

@@ -3,10 +3,10 @@ const fs = require('fs');
 const path = require('path');
 const {
   getPublishableSites, getDisplayName, esc, fmtSC, fmtPT, fmtMin, fmtPayout,
-  ensureDir, buildNav, buildFooter,
+  ensureDir, buildNav, buildFooter, PAGES_DIR,
 } = require('../shared');
 
-const OUT_DIR = path.join(__dirname, '..', '..', 'sites-like');
+const OUT_DIR = path.join(PAGES_DIR, 'sites-like');
 
 function findSimilarSites(source, all, limit = 5) {
   const sourceBonus = source.daily_bonus_sc || 0;

@@ -4,3 +4,9 @@
 !.dev.vars.example
 .env*
 !.env.example
+dist/
+node_modules/
+.astro/
+.astro-cache/
+.vite-cache/
+.codex-devserver.*.log

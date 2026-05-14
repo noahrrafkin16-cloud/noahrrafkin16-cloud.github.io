@@ -3,6 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "generate:pages": "node scripts/generate-all-pages.js"
+    "dev": "npm run generate:pages && node scripts/run-astro.mjs dev",
+    "build": "npm run generate:pages && npm run validate:content-plan && node scripts/run-astro.mjs build",
+    "preview": "node scripts/run-astro.mjs preview",
+    "generate:pages": "node scripts/generate-all-pages.js",
+    "validate:content-plan": "node scripts/validate-content-plan.js"
+  },
+  "devDependencies": {
+    "astro": "6.2.2"
   }
 }

@@ -3,10 +3,10 @@ const fs = require('fs');
 const path = require('path');
 const {
   getPublishableSites, getDisplayName, esc, fmtSC, fmtMin, fmtPayout,
-  ensureDir, buildNav, buildFooter,
+  ensureDir, buildNav, buildFooter, PAGES_DIR,
 } = require('../shared');
 
-const OUT_DIR = path.join(__dirname, '..', '..', 'best');
+const OUT_DIR = path.join(PAGES_DIR, 'best');
 
 function buildCasinoRow(site) {
   const name = getDisplayName(site.site_id);
